@@ -1,0 +1,14 @@
+# 原实验：Python 3.13、torch 2.6（CUDA 11.8）、transformers 5.17。
+# 整理后的检查：Python 3.14、torch 2.15（CPU）、transformers 5.26、accelerate 1.16、huggingface_hub 2.6。
+# 有 NVIDIA 显卡的话，先照 https://pytorch.org 装对应 CUDA 版本的 torch，再 pip install -r requirements.txt
+torch>=2.6
+# 要认得 qwen3_5 / qwen3_5_moe。moe2_*.py 给 MoE 专家模块打了补丁，是照 5.17 的内部写法写的；
+# 新版本如果改了 Qwen3_5MoeExperts.forward，那几个脚本会报错，可以退回：pip install "transformers==5.17.*"
+transformers>=5.17
+accelerate>=1.0
+huggingface_hub>=1.0
+safetensors>=0.4
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8
+pillow>=10.0

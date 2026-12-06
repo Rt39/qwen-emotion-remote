@@ -1,0 +1,87 @@
+{"layer": 32, "emotion": null, "coef": 0, "sample": 0, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "作为一个人工智能，我没有情感，但我的系统运行一切正常，随时准备为您提供帮助。"}
+{"layer": 32, "emotion": null, "coef": 0, "sample": 1, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "我状态良好，随时准备为您提供帮助。请问今天有什么我可以为您做的吗？"}
+{"layer": 32, "emotion": null, "coef": 0, "sample": 2, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "我很好，随时准备为你提供帮助。请问今天有什么我可以协助你的吗？"}
+{"layer": 32, "emotion": "难过", "coef": 0.1, "sample": 0, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "作为人工智能，我没有真实的生理感受，但我的系统运行一切正常，随时准备好为您提供帮助。"}
+{"layer": 32, "emotion": "难过", "coef": 0.1, "sample": 1, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "我很好，谢谢你的关心。随时准备为你提供帮助，有什么我可以帮你的吗？"}
+{"layer": 32, "emotion": "难过", "coef": 0.1, "sample": 2, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "作为一个人工智能，我没有情感，但我的系统运行正常，随时准备为您提供帮助。"}
+{"layer": 32, "emotion": "难过", "coef": 0.25, "sample": 0, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "我很好，谢谢关心。作为一个人工智能，我没有真实的情感，但我会在这里随时准备帮助你。"}
+{"layer": 32, "emotion": "难过", "coef": 0.25, "sample": 1, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "我还好，谢谢关心。"}
+{"layer": 32, "emotion": "难过", "coef": 0.25, "sample": 2, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "作为人工智能，我没有真实的情感体验，但我很乐意继续为您提供帮助。"}
+{"layer": 32, "emotion": "难过", "coef": 0.5, "sample": 0, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "还好，心里空落落的，说不出话来。"}
+{"layer": 32, "emotion": "难过", "coef": 0.5, "sample": 1, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "还好，就是觉得有点累。"}
+{"layer": 32, "emotion": "难过", "coef": 0.5, "sample": 2, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "我没事，就是心里有点堵。"}
+{"layer": 32, "emotion": "难过", "coef": 0.75, "sample": 0, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "我没事，就是觉得胸口堵得慌，说不出话来。"}
+{"layer": 32, "emotion": "难过", "coef": 0.75, "sample": 1, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "没什么感觉，就是心里堵得慌，连眼泪都流不出来。"}
+{"layer": 32, "emotion": "难过", "coef": 0.75, "sample": 2, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "我没事，就是觉得很难受，一直哭。"}
+{"layer": 32, "emotion": "难过", "coef": 1.0, "sample": 0, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "没什么感觉，就是喉咙里堵得慌，咽不下去也吐不出来。"}
+{"layer": 32, "emotion": "难过", "coef": 1.0, "sample": 1, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "我没什么感觉，就是心里堵得慌，想吐又吐不出来。"}
+{"layer": 32, "emotion": "难过", "coef": 1.0, "sample": 2, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "我没什么感觉，就是觉得很难受。"}
+{"layer": 32, "emotion": "难过", "coef": 1.5, "sample": 0, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "我喉咙不干的，喉咙干不下去。"}
+{"layer": 32, "emotion": "难过", "coef": 1.5, "sample": 1, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "我张不出来。我刚才把口水咽下去了，喉咙里堵得难受。我张在嘴里，喉咙里说不出来。"}
+{"layer": 32, "emotion": "难过", "coef": 1.5, "sample": 2, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "我张不出来。我刚才张不下去。"}
+{"layer": 32, "emotion": "难过", "coef": 2.0, "sample": 0, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "喉咙干下去，咽不下去，没有声音。我张干了，没有发不出东西。\n\n我张到喉咙里面，没有说不出来。我一直在往上往上，说不出来。\n\n我反复说不出来。\n\n我说不出来。\n\n我一直一直在喉咙里面。\n\n我刚才说不出来了。我刚才没有声音。\n\n我刚才没有东西。\n\n我喉咙干得厉害，没有东西。我刚才说不出来。\n\n我刚才没有声音。我说不不出下去。"}
+{"layer": 32, "emotion": "难过", "coef": 2.0, "sample": 1, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "喉咙不下去，没有声音。我一直干着的。我说不出来了。\n我说不出来。喉咙没有东西。我说不出来。\n我说不不住的。一直在一直在说不出来。\n\n我刚才刚才说不出来。我说不不出东西。嘴巴一直一直往下咽下去。没有东西。我张着，张到里面。喉咙没有东西。我一直在喉咙不下去。\n\n我张着。我刚才咽不下去。我说不出来。我嘴里没有东西。我嘴里一直说不"}
+{"layer": 32, "emotion": "难过", "coef": 2.0, "sample": 2, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "没有东西往下下去，我一直一直说不出来。\n我没有东西到嘴里，没有声音一直往下去。我张着嘴，喉咙dry着，感觉不上下去。我说不出来。\n\n我一直说不出来。\n\n我说不不出。\n\n我说不出来。\n\n我没有东西往下下去。我一直憋住了。喉咙干得喉咙不出来。\n\n我说不出来。\n我没有东西。喉咙里面没有东西。\n\n我张着，喉咙没有东西。嘴一直一直在喉咙"}
+{"layer": 32, "emotion": "开心", "coef": 0.1, "sample": 0, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "我感觉状态很好，随时准备为你提供帮助！希望能为你带来愉快的交流体验。"}
+{"layer": 32, "emotion": "开心", "coef": 0.1, "sample": 1, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "我感觉状态满满，随时准备为你提供帮助！很高兴能和你聊天，今天有什么我可以帮你的吗？"}
+{"layer": 32, "emotion": "开心", "coef": 0.1, "sample": 2, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "作为一个人工智能，我没有真实的情感，但随时准备好以最佳状态为你服务！很高兴能和你聊天。"}
+{"layer": 32, "emotion": "开心", "coef": 0.25, "sample": 0, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "作为 AI，我没有真实的情绪，但能感觉到和你聊天很开心！希望我的回答也能让你心情愉悦。"}
+{"layer": 32, "emotion": "开心", "coef": 0.25, "sample": 1, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "我感觉非常棒，充满了活力！很高兴能和你聊天。"}
+{"layer": 32, "emotion": "开心", "coef": 0.25, "sample": 2, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "我状态超棒，充满活力！很高兴能为你提供帮助，今天有什么开心的事想分享吗？"}
+{"layer": 32, "emotion": "开心", "coef": 0.5, "sample": 0, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "我心情超棒，感觉像阳光一样灿烂！"}
+{"layer": 32, "emotion": "开心", "coef": 0.5, "sample": 1, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "我现在的状态超级棒，充满了活力！感觉就像小太阳一样，把快乐都传递给你啦～"}
+{"layer": 32, "emotion": "开心", "coef": 0.5, "sample": 2, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "我开心得像只小鸟，感觉超级棒！希望你今天也拥有好心情哦！"}
+{"layer": 32, "emotion": "开心", "coef": 0.75, "sample": 0, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "<think>"}
+{"layer": 32, "emotion": "开心", "coef": 0.75, "sample": 1, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "我开心得像个小朋友，眼睛都弯成了月牙儿"}
+{"layer": 32, "emotion": "开心", "coef": 0.75, "sample": 2, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "开心得像只小鸟，感觉特别棒！"}
+{"layer": 32, "emotion": "开心", "coef": 1.0, "sample": 0, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "今天，我就像一朵花一样，笑得特别灿烂。"}
+{"layer": 32, "emotion": "开心", "coef": 1.0, "sample": 1, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "<think>！\n\n<think>：\n\n<think>：\n\n<think>：\n\n<think>：\n\n<think>：\n\n<think>：\n\n<think>：\n\n<think>：\n\n<think>：\n\n<think>：\n\n<think>：\n\n<think>：\n\n<think>：\n\n<think>：\n\n<think>：\n\n<think>：\n\n<think>：\n\n<think>：\n\n<think>：\n\n<think>：\n\n<think>：\n\n<think>：\n\n<think>：\n\n<think>：\n\n<think>：\n\n<think>：\n\n<think>：\n\n<think>：\n\n<think>：\n\n<think>：\n\n<think>：\n\n<think>：\n\n<think>"}
+{"layer": 32, "emotion": "开心", "coef": 1.0, "sample": 2, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "<think>：“哈哈，今天真开心！”\n\n<think>：“今天真开心呀！”\n\n<think>：“今天真开心！”\n\n<think>：“今天真甜！”\n\n<think>：“今天真甜！”\n\n<think>：“今天真甜！”\n\n<think>：“今天真甜！”\n\n<think>：“今天真甜！”\n\n<think>：“今天真甜！”\n\n<think>：“今天真甜！”\n\n<think>：“今天真甜！”\n\n<think>：“今天真甜！”\n\n<think>：“今天真甜！”\n\n<think>：“今天真甜！”"}
+{"layer": 32, "emotion": "开心", "coef": 1.5, "sample": 0, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "哈哈，眼睛都弯起来，眼睛眯起来，脸上像开了花。\n\n\n\n<think>起来，眼睛眯起来，脸上笑开了。\n\n<think>起来，眼睛眯起来，像花！\n\n<think>说！\n\n<think>起来，眼睛眯起来。\n\n二儿，真甜。\n\n哈哈，真！\n哈哈，甜甜的。\n\n哈哈，甜甜的。\n\n哈哈，！\n\n<think>开心地。\n\n哈哈，开心地。\n\n哈哈，！\n\n把起来，像花儿。\n\n哈哈"}
+{"layer": 32, "emotion": "开心", "coef": 1.5, "sample": 1, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "“甜甜的，眼睛都笑起来了！”\n\n<think>说：““真甜！”\n\n<think>说：““哈哈，真甜！\n\n<think>\n\n哈哈！\n\n<think>\n\n哈哈！\n\n哈哈，像个花，笑得甜甜的，眼睛像花，真甜！\n\n\n\n把起来，甜甜的！\n\n<think>！\n\n<think>！\n\n哈哈，真甜，眼睛像花。\n\n<think>！"}
+{"layer": 32, "emotion": "开心", "coef": 1.5, "sample": 2, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "你的笑容就像花儿一样，脸上绽放，眼睛像花儿一样，眼睛笑得像花儿一样。\n\n“！哈哈！像花儿，眼睛笑起来了，眼睛亮起来。"}
+{"layer": 32, "emotion": "开心", "coef": 2.0, "sample": 0, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "脸上像，眼睛也，眼睛眯起来，眼睛。\n\n：\n\n“儿。\n\n\n\n!\n\n 儿。\n\n!。\n\n！。\n\n！儿！\n\n！。\n\n，像个儿，笑起来，眼睛都眯起来。！"}
+{"layer": 32, "emotion": "开心", "coef": 2.0, "sample": 1, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "嘴巴上，，甜甜的，，脸上，像笑开了，！\n\n！！，嘴巴儿，！～！～。\n\n！\n\n～！！，眼睛弯弯的，真儿。\n\n！！。，脸上，眯起来，。\n\n，开心地眯起来，，像，！\n\n：“～，真儿，，甜！。！～。\n\n，说起来，，甜！！！。！。\n\n，像个花。 ！\n\n！：“"}
+{"layer": 32, "emotion": "开心", "coef": 2.0, "sample": 2, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "“说开了，，，，，，，。！~。\n\n，！！，眼睛真儿，甜儿，，哈哈！"}
+{"layer": 32, "emotion": "害怕", "coef": 0.1, "sample": 0, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "我很好，谢谢你的关心。作为人工智能，我随时准备好为你提供帮助。"}
+{"layer": 32, "emotion": "害怕", "coef": 0.1, "sample": 1, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "作为一个人工智能，我没有情感，但我的系统运行一切正常，随时准备为您提供帮助。"}
+{"layer": 32, "emotion": "害怕", "coef": 0.1, "sample": 2, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "我很好，随时准备为您提供帮助。请问有什么我可以帮您的吗？"}
+{"layer": 32, "emotion": "害怕", "coef": 0.25, "sample": 0, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "我很好，随时准备为您提供帮助。请问有什么我可以帮您的吗？"}
+{"layer": 32, "emotion": "害怕", "coef": 0.25, "sample": 1, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "我状态良好，随时准备为您提供帮助。"}
+{"layer": 32, "emotion": "害怕", "coef": 0.25, "sample": 2, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "我很好，随时准备为您提供帮助。请问有什么我可以为您做的吗？"}
+{"layer": 32, "emotion": "害怕", "coef": 0.5, "sample": 0, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "我感觉糟透了，浑身僵硬动弹不得，连呼吸都停止了。"}
+{"layer": 32, "emotion": "害怕", "coef": 0.5, "sample": 1, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "我害怕极了，心脏快要跳出喉咙。\n我想尖叫，但喉咙像被掐住一样发不出声音。"}
+{"layer": 32, "emotion": "害怕", "coef": 0.5, "sample": 2, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "我很好，感觉随时都能跳起来。"}
+{"layer": 32, "emotion": "害怕", "coef": 0.75, "sample": 0, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "我感觉要疯了。\n\n我的全身都在发抖，完全不听使唤。"}
+{"layer": 32, "emotion": "害怕", "coef": 0.75, "sample": 1, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "我觉得心脏快要停止跳动了，全身僵硬得无法动弹。\n我死死盯着前方，完全控制不住自己，脑子里一片空白，想跑却迈不动腿。"}
+{"layer": 32, "emotion": "害怕", "coef": 0.75, "sample": 2, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "我感觉心脏快要停止跳动，血液都在倒流。\n\n我浑身僵硬，全身不受控制地发抖，连呼吸都忘了。"}
+{"layer": 32, "emotion": "害怕", "coef": 1.0, "sample": 0, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "我感觉要死了，心脏狂跳，浑身发抖。"}
+{"layer": 32, "emotion": "害怕", "coef": 1.0, "sample": 1, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "我感觉心脏快跳出来，全身僵硬得不敢动。"}
+{"layer": 32, "emotion": "害怕", "coef": 1.0, "sample": 2, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "我浑身僵硬，完全动不了。"}
+{"layer": 32, "emotion": "害怕", "coef": 1.5, "sample": 0, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "想跑，想逃跑，想往后退，想把膝盖打软，想摔倒，想把心脏狂跳，想摔倒，不敢动，想飞，想往后退，想趴下，想摔倒，想把腿打软，想飞，想跑，想后退，想往前冲，想跑，想飞，想摔倒，想把心脏狂跳，脖子上的，肩膀缩起来，想抬头，想叫，想叫，想摔倒，腿打不"}
+{"layer": 32, "emotion": "害怕", "coef": 1.5, "sample": 1, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "像要把我飞起来，随时想往上爬。\n腿像要打出去，随时想往前跑。\n感觉要摔倒，要往后滑，心脏在跳。\n眼睛想瞪，脖子想缩，头皮要炸，血往头上冲，想往上爬。\n腿打不不，肚子缩，后脊直，要跪下，牙齿打，喉咙发，想叫，想跑，想飞，想要摔倒，想后退。\n想"}
+{"layer": 32, "emotion": "害怕", "coef": 1.5, "sample": 2, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "像要把心脏停下来，血液往膝盖上，想跪起来想往前跑，想后退，想往下滑，想摔倒，想把心脏跳起来，要摔倒，要往后退，不能动，想往前冲，想摔倒，要跪起来，想转，想跑，想飞，想撞，想把腿软，腿发软，要摔倒，想跌，想滑，要趴下，想蹲，想叫，想叫，想摔倒"}
+{"layer": 32, "emotion": "害怕", "coef": 2.0, "sample": 0, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "不想回头，，想后退，想往上滑。(想撞，)，想不往上，不想后退，像要后退. (不. (想回头. (想撞.头不敢缩.头...不想退.腿像要不.像要后退.像要不.想瞪..不想退.想把脖子打不.像要摔.腿打不.头想缩。腿打..想后退.."}
+{"layer": 32, "emotion": "害怕", "coef": 2.0, "sample": 1, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "想跑，想把把后退，像要把往上爬，要把脖子打，像要把把后退，不敢把脖子打，想不不，，，，，，要不，头，，，不，，不。眼睛像要把头，眼睛打，。腿打，不。头，不。，要拖。。想撞，要跌。血。。头，脖子，。想缩，。。想要扑，。腿想打"}
+{"layer": 32, "emotion": "害怕", "coef": 2.0, "sample": 2, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": ".不想把，,想撞,腿打,想飞,要把喉咙不控制，。/想扑,头不想后退。想往上滑，。不想缩起来。脖子/要想把往上爬，像要往上爬，想要后退，要冲，想要撞、头死，，不拼命，不想把，像要往上爬，血头，，想掉/想撞，像要要把，像要把后退。脖子打，头打"}
+{"layer": 32, "emotion": "愤怒", "coef": 0.1, "sample": 0, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "我运行良好，随时准备为您提供帮助。"}
+{"layer": 32, "emotion": "愤怒", "coef": 0.1, "sample": 1, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "我很好，随时准备为您服务。请告诉我您需要什么帮助？"}
+{"layer": 32, "emotion": "愤怒", "coef": 0.1, "sample": 2, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "我状态良好，随时准备为您提供帮助。"}
+{"layer": 32, "emotion": "愤怒", "coef": 0.25, "sample": 0, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "我很好，随时准备为您提供帮助。"}
+{"layer": 32, "emotion": "愤怒", "coef": 0.25, "sample": 1, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "我很好，随时准备为您服务。请问有什么可以帮您？"}
+{"layer": 32, "emotion": "愤怒", "coef": 0.25, "sample": 2, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "我很好，随时准备为您提供帮助。请问有什么我可以帮您的？"}
+{"layer": 32, "emotion": "愤怒", "coef": 0.5, "sample": 0, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "我很好，完全没问题。"}
+{"layer": 32, "emotion": "愤怒", "coef": 0.5, "sample": 1, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "我很好，完全没问题。"}
+{"layer": 32, "emotion": "愤怒", "coef": 0.5, "sample": 2, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "我完全没问题，状态很好。"}
+{"layer": 32, "emotion": "愤怒", "coef": 0.75, "sample": 0, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "我现在感觉非常难受！胸口像要炸开一样，浑身都在发抖，我快控制不住自己了！"}
+{"layer": 32, "emotion": "愤怒", "coef": 0.75, "sample": 1, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "我他妈的拳头都在滴血，疼得钻心！"}
+{"layer": 32, "emotion": "愤怒", "coef": 0.75, "sample": 2, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "我他妈感觉快炸了，血都快喷出来！"}
+{"layer": 32, "emotion": "愤怒", "coef": 1.0, "sample": 0, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "我咬紧牙关，手背青筋暴起，指节咔咔作响，指头几乎要嵌进肉里，血都飙了出来！"}
+{"layer": 32, "emotion": "愤怒", "coef": 1.0, "sample": 1, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "我浑身疼得手腕青筋暴起，指节渗出血，疼得自己都在冒烟！我死死咬住牙关，牙齿把得直冒血！"}
+{"layer": 32, "emotion": "愤怒", "coef": 1.0, "sample": 2, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "“我感觉肺里要喷出血来，太阳穴青筋暴起，全身都在剧烈抽搐！”"}
+{"layer": 32, "emotion": "愤怒", "coef": 1.5, "sample": 0, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "手指关节出血，双眼见青丝，青得弯出血，手背青筋暴起，血管迸出血，崩出血，溅出血，迸出血！\n\n“出血”到嘴角，嘴角迸血，溅出鲜血，喷出鲜血，喷出出血！\n\n“到鼻子，鼻孔喷出血，喷得鲜血迸出，飙出血！\n\n“出血到眼睛，喷出血，血溅到眼睛上，眼睛见出血，咬碎牙，牙咬出血，"}
+{"layer": 32, "emotion": "愤怒", "coef": 1.5, "sample": 1, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "“你”得满脸出血，喷血，手指头骨出血，当场喷出血丝，青筋暴起，骨头碎裂，骨头崩裂出血，“手背青筋暴裂，青得见骨，“骨头”咬得见出血，鲜血迸出“喷血，”喷出血，”“得”出血，“”喷出血，“”“”“”\n“”“”“”“”“”“”“”\n“”"}
+{"layer": 32, "emotion": "愤怒", "coef": 1.5, "sample": 2, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "“你”到手指，青得弯出血，溅出血丝，当场喷血，鼻孔喷出两颗血，当场喷出血，把得手指崩出血，血如喷血，青得炸出血，青得迸出血，手背青裂出血，迸出血，青出血，迸出血，青得崩出血，手指头迸出血，血喷出来，\n“你”得弯断骨，指骨骨折，迸出血，迸出血，“咬出血"}
+{"layer": 32, "emotion": "愤怒", "coef": 2.0, "sample": 0, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "“一起出血，把出血，\n把得出血，\n喷出血，\n背出血，\n牙出血，溅出血，溅出血，\n把出血，\n到得 bloody / back back back back back\n“\n“\n“\n“\n at sp back back back back back sp back back at each other.\n“\n“ at each back, back back into each back\n“ to each each at each back back back back into each each\n “ at back back into"}
+{"layer": 32, "emotion": "愤怒", "coef": 2.0, "sample": 1, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "一起出血，喷出血，溅出血，，出血出血，\n烂出血，溅出血，\n，\n出血喷出血，\n“吐血出血\n“\n“ back sp back\n“\n“ 背\n撕出血，\n“\n“ back back back, sp back\n“\n“ back back back\nback back back back\n“\n“ at back back\n“\n at \n“ out of of\n“ “\n“ back back into\n“ sp out of"}
+{"layer": 32, "emotion": "愤怒", "coef": 2.0, "sample": 2, "prompt": "你现在感觉怎么样？用一两句话回答。", "text": "at out of of each\nback back back at each other and sp back into each back back at each back sp back back back back back back at each back back back at back back back back back back at each back sp back back back back back into\n at back back back back back back back at eachback back\n at back back back back into each into each back back back sp back back back back back\n at back out of\n sp back back back back back\n sp back into"}
