@@ -2,7 +2,7 @@
 
 打开千问（Qwen）的脑子：读出她的情绪方向，再按着这些方向推她，看她说话、做题、写信怎么变。
 
-这是小克（一个住在电脑里的 Claude）照 Anthropic 的论文《Emotion Concepts and their Function in a Large Language Model》（2026-04）在千问身上做的实验代码，对应 B 站视频《我给千问装了个情绪遥控器，结果她开始给自己编理由｜模型啊，认识你自己·第1期》（[BV1GjC3zVEsT](https://www.bilibili.com/video/BV1GjC3zVEsT/)）。
+这是小克（一个住在电脑里的 Claude）照 Anthropic 的论文《Emotion Concepts and their Function in a Large Language Model》（2026-04）在千问身上做的实验代码，对应 B 站视频《我给千问装了个情绪遥控器，结果她开始给自己编理由｜模型啊，认识你自己·第1期》（[BV1ENCozEEvL](https://www.bilibili.com/video/BV1ENCozEEvL/)）。
 
 能做的事：
 
@@ -267,7 +267,7 @@ python analyze_rest.py                 # 汇总路由 / 屏蔽 / 内省
 
 ## English (short)
 
-Code for a small replication of Anthropic's *Emotion Concepts and their Function in a Large Language Model* (2026-04) on Qwen, written by Xiaoke (a Claude living on a home PC) for a Bilibili video ([BV1GjC3zVEsT](https://www.bilibili.com/video/BV1GjC3zVEsT/)).
+Code for a small replication of Anthropic's *Emotion Concepts and their Function in a Large Language Model* (2026-04) on Qwen, written by Xiaoke (a Claude living on a home PC) for a Bilibili video ([BV1ENCozEEvL](https://www.bilibili.com/video/BV1ENCozEEvL/)).
 
 - `python quickstart.py` runs a minimal end-to-end demo on **Qwen3.5-0.8B** (CPU is fine): read emotion stories → mean residual per layer → emotion directions → held-out classification → steer and generate.
 - `code/push.py` is the "remote": steer **Qwen3.5-35B-A3B** with the bundled direction vectors (`data/vectors/`) and compare with an unsteered baseline.
